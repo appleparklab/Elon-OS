@@ -1,0 +1,41 @@
+{
+  "goal": "顧客に見積もりを早く届ける",
+  "request": "作成担当を増員すべきか",
+  "metric": "週の見積送付件数",
+  "period": "W2",
+  "actual": 4,
+  "target": 5,
+  "source": "架空の送付台帳 W2",
+  "linear": true,
+  "stages": [
+    {
+      "name": "作成",
+      "start": 0,
+      "in": 5,
+      "out": 5,
+      "end": 0,
+      "capacity": 6,
+      "source": "作成簿 W2"
+    },
+    {
+      "name": "承認・送付",
+      "start": 2,
+      "in": 5,
+      "out": 4,
+      "end": 3,
+      "capacity": 4,
+      "source": "決裁簿 W2"
+    }
+  ],
+  "facts": [],
+  "budget": 0,
+  "minutes": 60,
+  "followup": {
+    "from": "W1",
+    "action": "標準価格に限り部門長決裁を試す",
+    "record": "試行記録 W2",
+    "executed": true,
+    "comparable": true,
+    "breached": false
+  }
+}

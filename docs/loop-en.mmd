@@ -1,0 +1,22 @@
+%%{init: {"theme":"base","themeVariables":{"fontFamily":"Arial, Yu Gothic UI, sans-serif","fontSize":"21px","lineColor":"#527187","primaryTextColor":"#0d253b","edgeLabelBackground":"#ffffff"},"flowchart":{"curve":"basis","htmlLabels":false,"nodeSpacing":36,"rankSpacing":38,"padding":16,"wrappingWidth":440}}}%%
+flowchart TB
+A["01   Frame the decision"] --> B["02   Locate the constraint"]
+B --> C{"03   Can we rule out alternatives?"}
+C --> P["Seek missing evidence"]
+P --> A
+C -->|Supported| D["04   Compare outcomes and costs"]
+D --> E{"05   Who can decide?"}
+E --> F["Leader decides"]
+E --> G["Team decides"]
+F --> H["06   Review outcomes and side effects"]
+G --> H
+H -->|Next period| A
+H -->|Stop rule| R["Recommend rollback"]
+classDef base fill:#eef4fa,stroke:#b9cde1,color:#112a42,stroke-width:1.5px
+classDef check fill:#17344c,stroke:#17344c,color:#ffffff
+classDef pass fill:#ccf6ed,stroke:#3aaf96,color:#064f45
+classDef waitClass fill:#fff3dc,stroke:#eba94f,color:#784107
+class A,B,D,H base
+class C,E check
+class F,G pass
+class P,R waitClass

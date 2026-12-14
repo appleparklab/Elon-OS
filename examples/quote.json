@@ -1,0 +1,152 @@
+{
+  "goal": "顧客に見積もりを早く届ける",
+  "request": "作成担当を増員すべきか",
+  "metric": "週の見積送付件数",
+  "period": "W1",
+  "actual": 3,
+  "target": 5,
+  "source": "架空の送付台帳 W1",
+  "linear": true,
+  "stages": [
+    {
+      "name": "作成",
+      "start": 0,
+      "in": 5,
+      "out": 5,
+      "end": 0,
+      "capacity": 6,
+      "source": "作成簿 W1"
+    },
+    {
+      "name": "承認・送付",
+      "start": 0,
+      "in": 5,
+      "out": 3,
+      "end": 2,
+      "capacity": 3,
+      "source": "決裁簿 W1"
+    }
+  ],
+  "facts": [
+    {
+      "id": "wait",
+      "note": "完成後に承認を待っていた",
+      "source": "送付台帳",
+      "observed": true,
+      "period": "W1",
+      "kind": "record"
+    },
+    {
+      "id": "late",
+      "note": "作成が期限を過ぎていた",
+      "source": "作成簿",
+      "observed": false,
+      "period": "W1",
+      "kind": "record"
+    },
+    {
+      "id": "rule",
+      "note": "社長は標準価格案件の決裁権を試行的に移せる",
+      "source": "決裁規程",
+      "observed": true,
+      "period": "W1",
+      "kind": "record"
+    },
+    {
+      "id": "trial",
+      "note": "部門長も社長も週一件の追加確認が可能",
+      "source": "担当者予定表",
+      "observed": true,
+      "period": "W1",
+      "kind": "record"
+    },
+    {
+      "id": "scope",
+      "note": "標準価格のみ対象とし値引き審査を維持できる",
+      "source": "審査票",
+      "observed": true,
+      "period": "W1",
+      "kind": "record"
+    }
+  ],
+  "premise": {
+    "stage": "承認・送付",
+    "required": "値引きには社長決裁が必要",
+    "custom": "標準価格も社長が全件承認",
+    "owner": "社長",
+    "basis": "rule"
+  },
+  "hypotheses": [
+    {
+      "name": "承認待ち",
+      "predictions": [
+        {
+          "id": "wait",
+          "expected": true
+        }
+      ],
+      "disproof": "作成後すぐ承認されている"
+    },
+    {
+      "name": "作成遅れ",
+      "predictions": [
+        {
+          "id": "late",
+          "expected": true
+        }
+      ],
+      "disproof": "全件期限内に作成済み"
+    }
+  ],
+  "steps": [
+    "値引きの決裁権を守る",
+    "標準価格のみ社長確認を外す",
+    "審査項目を標準化",
+    "追加の確認枠を設ける"
+  ],
+  "budget": 0,
+  "minutes": 60,
+  "reviewDate": "W2末",
+  "options": [
+    {
+      "action": "標準価格に限り部門長決裁を試す",
+      "phase": 1,
+      "cause": "承認待ち",
+      "gain": 1,
+      "cost": 0,
+      "minutes": 10,
+      "link": "部門長が一件引き受ける",
+      "tradeoff": "標準価格の判定ミス",
+      "basis": "trial",
+      "clearance": "scope",
+      "authority": {
+        "owner": "営業部長",
+        "level": "lead",
+        "rights": "決裁枠変更は社長の承認事項",
+        "basis": "rule"
+      },
+      "guard": "権限外の送付が一件発生",
+      "rollback": "元の承認方法に戻す"
+    },
+    {
+      "action": "社長の確認枠を増やす",
+      "phase": 3,
+      "cause": "承認待ち",
+      "gain": 1,
+      "cost": 0,
+      "minutes": 40,
+      "link": "週に一枠を追加",
+      "tradeoff": "社長の他の仕事が遅れる",
+      "basis": "trial",
+      "clearance": "scope",
+      "authority": {
+        "owner": "営業部長",
+        "level": "lead",
+        "rights": "決裁枠変更は社長の承認事項",
+        "basis": "rule"
+      },
+      "guard": "権限外の送付が一件発生",
+      "rollback": "元の承認方法に戻す"
+    }
+  ]
+}

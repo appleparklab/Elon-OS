@@ -1,0 +1,22 @@
+%%{init: {"theme":"base","themeVariables":{"fontFamily":"Arial, Yu Gothic UI, sans-serif","fontSize":"21px","lineColor":"#527187","primaryTextColor":"#0d253b","edgeLabelBackground":"#ffffff"},"flowchart":{"curve":"basis","htmlLabels":false,"nodeSpacing":36,"rankSpacing":38,"padding":16,"wrappingWidth":440}}}%%
+flowchart TB
+A["01   目的と記録を整理"] --> B["02   遅れの原因を絞る"]
+B --> C{"03   原因を絞れたか"}
+C --> P["証拠不足なら記録を追加"]
+P --> A
+C -->|確認済み| D["04   現状・代替案の成果と負担を比較"]
+D --> E{"05   誰が決められるか"}
+E --> F["経営者が判断"]
+E --> G["現場に委任"]
+F --> H["06   試行結果と副作用を検証"]
+G --> H
+H -->|次の期間| A
+H -->|中止条件| R["元に戻す提案"]
+classDef base fill:#eef4fa,stroke:#b9cde1,color:#112a42,stroke-width:1.5px
+classDef check fill:#17344c,stroke:#17344c,color:#ffffff
+classDef pass fill:#ccf6ed,stroke:#3aaf96,color:#064f45
+classDef waitClass fill:#fff3dc,stroke:#eba94f,color:#784107
+class A,B,D,H base
+class C,E check
+class F,G pass
+class P,R waitClass

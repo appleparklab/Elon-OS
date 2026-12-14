@@ -1,5 +1,5 @@
 // One unit passes through every step. No loss, branching or rework.
-const ok = s => typeof s === 'string' && !!s.trim()
+import {text as ok} from './engine.mjs'
 const count = n => Number.isSafeInteger(n) && n >= 0
 const phases = ['要件を疑う','削除','簡素化','高速化','自動化']
 export function decide(c) {

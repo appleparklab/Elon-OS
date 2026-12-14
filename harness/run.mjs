@@ -1,16 +1,19 @@
 import {readFileSync,writeFileSync,mkdirSync} from 'node:fs'
 import {resolve,join} from 'node:path'
 import {decide,review} from './decision.mjs'
+import {analyze,recheck,revise,guide} from './engine.mjs'
 const read=file=>JSON.parse(readFileSync(file,'utf8').replace(/^\uFEFF/,''))
 const [mode,...args]=process.argv.slice(2)
 try{
-  const n=mode==='review'?2:1
-  if(!['review','decide'].includes(mode)||![n,n+1].includes(args.length)||args[n] && args[n]!=='--save')
-    throw Error('node harness/run.mjs decide case.json [--save]  /  review previous.json current.json [--save]')
-  const inputs=args.slice(0,n).map(read)
-  const output=n===2?review(...inputs):decide(inputs[0])
-  console.log(JSON.stringify(output,null,2))
-  if(args[n]){
+  const commands={analyze,recheck,revise,guide,decide,review}
+  const save=args.at(-1)==='--save'
+  if(save)args.pop()
+  if(!Object.hasOwn(commands,mode)||args.length!==commands[mode].length)
+    throw Error('node harness/run.mjs analyze case.json | recheck before.json after.json | revise snapshots.json | guide name [--save]')
+  const inputs=mode==='guide'?args:args.map(read)
+  const output=commands[mode](...inputs)
+  console.log(typeof output==='string'?output:JSON.stringify(output,null,2))
+  if(save){
     const dir=resolve('private','history')
     mkdirSync(dir,{recursive:true})
     const path=join(dir,Date.now()+'.json')
