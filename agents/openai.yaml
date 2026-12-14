@@ -1,0 +1,4 @@
+interface:
+  display_name: "Elon OS"
+  short_description: "今週の経営課題を一件に絞り、前回の施策を実績から再検討"
+  default_prompt: "$elon-os 今週私が決める一件を選んでください。"

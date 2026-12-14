@@ -1,0 +1,68 @@
+{
+  "metric": "週の利用開始社数",
+  "period": "2026-W50",
+  "actual": 4,
+  "goal": 8,
+  "contracts": 8,
+  "source": "架空の利用開始台帳 W50",
+  "linear": true,
+  "stages": [
+    {
+      "name": "資料提出",
+      "start": 0,
+      "in": 8,
+      "out": 8,
+      "end": 0,
+      "capacity": 10,
+      "source": "架空の資料一覧 W50"
+    },
+    {
+      "name": "初期設定",
+      "start": 0,
+      "in": 8,
+      "out": 4,
+      "end": 4,
+      "capacity": 4,
+      "source": "架空の設定票 W50"
+    }
+  ],
+  "analysis": {
+    "stage": "初期設定",
+    "need": "利用できる安全な設定",
+    "assumption": "全社で個別配色が必須",
+    "cause": "配色調整で設定枠を使い切る",
+    "alternative": "利用指定日待ち",
+    "check": "待機4社とも即日希望。週360分の枠を使い切り、1社90分中配色に30分。",
+    "record": "架空の工数票1〜4・希望日票5〜8",
+    "verified": true,
+    "disproof": "配色を省いても60分を超える",
+    "steps": [
+      "事業責任者の方針。契約指定なし、対象者は標準色に同意済み",
+      "配色作業を省く"
+    ],
+    "options": [
+      {
+        "phase": 1,
+        "action": "同意済みの顧客に1週間だけ標準配色を適用",
+        "tradeoff": "後日の変更依頼",
+        "link": "360分で6社が開始可能"
+      },
+      {
+        "phase": 3,
+        "action": "応援要員を追加",
+        "tradeoff": "他部署が遅延",
+        "link": "180分追加で2社増"
+      }
+    ],
+    "reason": "他部署に影響せず原因を検証できる",
+    "owner": "導入担当",
+    "authority": "lead",
+    "rights": "社内方針の例外は事業責任者の承認が必要",
+    "safe": true,
+    "target": 6,
+    "guard": "契約相違や配色の苦情が1件発生",
+    "rollback": "試行を止め個別設定に戻す",
+    "review": "2026-12-21",
+    "selected": "同意済みの顧客に1週間だけ標準配色を適用"
+  }
+}

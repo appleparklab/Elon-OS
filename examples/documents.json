@@ -1,0 +1,29 @@
+{
+  "metric": "週の利用開始社数",
+  "period": "2026-W50",
+  "actual": 4,
+  "goal": 8,
+  "contracts": 8,
+  "source": "架空の利用開始台帳 W50",
+  "linear": true,
+  "stages": [
+    {
+      "name": "資料提出",
+      "start": 0,
+      "in": 8,
+      "out": 4,
+      "end": 4,
+      "capacity": 10,
+      "source": "架空の資料一覧 W50"
+    },
+    {
+      "name": "初期設定",
+      "start": 0,
+      "in": 4,
+      "out": 4,
+      "end": 0,
+      "capacity": 8,
+      "source": "架空の設定票 W50"
+    }
+  ]
+}

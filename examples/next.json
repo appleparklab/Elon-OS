@@ -1,0 +1,37 @@
+{
+  "metric": "週の利用開始社数",
+  "period": "2026-W51",
+  "actual": 6,
+  "goal": 8,
+  "contracts": 8,
+  "source": "架空の利用開始台帳 W51",
+  "linear": true,
+  "stages": [
+    {
+      "name": "資料提出",
+      "start": 0,
+      "in": 8,
+      "out": 8,
+      "end": 0,
+      "capacity": 10,
+      "source": "架空の資料一覧 W51"
+    },
+    {
+      "name": "初期設定",
+      "start": 4,
+      "in": 8,
+      "out": 6,
+      "end": 6,
+      "capacity": 6,
+      "source": "架空の設定票 W51"
+    }
+  ],
+  "followup": {
+    "from": "2026-W50",
+    "action": "同意済みの顧客に1週間だけ標準配色を適用",
+    "executed": true,
+    "breached": false,
+    "comparable": true,
+    "record": "架空の試行日誌 W51"
+  }
+}
