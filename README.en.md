@@ -1,84 +1,101 @@
 # Elon OS
 
-**Where would a leader’s time make the biggest difference this week?**
-
 [ApplePark Lab](https://github.com/appleparklab) · [日本語](README.md) · English · [MIT](LICENSE)
 
-Eight companies sign each week. Four go live. Should you hire more salespeople? Elon OS first asks what customers are waiting for. It helps you identify one decision that needs leadership, delegate work the team can handle, or ask for the missing evidence.
+**Which decision needs your attention this week?** Elon OS is a Codex skill for leaders who want to find the one decision that will help their team move forward.
 
-An independent project inspired by Elon Musk’s public remarks. No affiliation with Musk or his companies.
+Suppose you ask, “Customers wait too long for quotes. Should we hire someone?” First, find out **whether the team spent that time preparing the quote or waiting for you to approve it**.
 
-## Same numbers, different decisions
+If completed quotes sit in your inbox, the decision becomes “Which quotes really need my approval?” If the cause is unclear, the first question is “When was the last quote ready, and when was it approved?”
+
+## Where the harness runs and what it checks
+
+| Open | Responsibility |
+|---|---|
+| [SKILL.md](SKILL.md) → [skills/](skills/) | Codex interprets the request, investigates causes and prepares the input. |
+| [harness/run.mjs](harness/run.mjs) | Entry point. Reads the files, dispatches the command and prints the result. |
+| [harness/decision.mjs](harness/decision.mjs) · `decide()` | Checks counts, competing explanations, options, authority and stop conditions. Returns a question at the first gap. |
+| [harness/decision.mjs](harness/decision.mjs) · `review()` | Compares the trial with the previous proposal. When comparable, calls `decide()` again without recycling the old hypothesis. |
+
+```mermaid
+sequenceDiagram
+    participant U as Leader
+    participant C as Codex
+    participant H as Harness
+    U->>C: Question and records
+    loop Only while new evidence is available
+        C->>H: Run decide
+        H-->>C: Evidence gaps or decision
+        opt Evidence missing
+            C-->>U: Ask for a specific record
+            U->>C: New evidence
+        end
+    end
+    C-->>U: Proposal or reason to pause
+    U->>C: Trial results
+    C->>H: Run review
+    H->>H: If comparable, run decide again
+    H-->>C: Outcome and next check
+    C-->>U: What to reconsider
+```
+
+**During a conversation**　Codex looks for missing evidence and reruns the check when it finds some. The `skills` list names the relevant procedures. The program does not call a model or verify the truth of the records.
+
+**After a trial**　A person supplies the results. A breach prompts a rollback recommendation. Incomparable evidence puts the review on hold. There is no weekly scheduler.
+
+### Trace the quote example
+
+```sh
+node harness/demo.mjs
+```
+
+Run from the installed project folder. The [demo](harness/demo.mjs) feeds fictional records into the actual decision functions, printing each stage in Japanese.
+
+| Evidence added | Result |
+|---|---|
+| Initial question | Ask where the delay occurred. |
+| Preparation and approval records | Investigate approval delays and rule out late preparation. |
+| Timely preparation and competing options | Pause to check who may change the approval policy. |
+| Authority and stop rules | Ask the CEO to authorize a trial of department approval for standard quotes. |
+| Next week’s deliveries | The trial met its target. The backlog still grew, so investigate again. |
+
+
+## What is included
+
+[Elon OS](SKILL.md) is a single entry point. It includes [notes on Musk’s public remarks](knowledge/sources.md), [six procedures for Codex](skills/) and a [Node.js harness](harness/decision.mjs) that checks whether a proposal meets the required conditions.
+
+**The following tools informed the design.** Their original skills are neither bundled nor called at runtime. No separate installation of those tools is required.
+
+| Design reference | Procedure adapted for Elon OS | File |
+|---|---|---|
+| Musk on time allocation, metric-diagnostics | Define the outcome and locate the stage limiting progress | [Bottleneck](skills/bottleneck.md) |
+| First principles, gstack office-hours | Separate essential requirements from habits | [First principles](skills/first-principles.md) |
+| Founder Studio, gstack investigate | Separate observations from hypotheses and test another explanation | [Challenge](skills/challenge.md) |
+| Musk’s process improvement method, gstack plan-ceo-review | Consider removing work and compare the consequences of alternatives | [Algorithm](skills/algorithm.md) |
+| AI Native Founder Orchestrator | Check whether the founder is holding up work and who can decide | [Time allocation](skills/time-allocation.md) |
+| Edge Pipeline Orchestrator | Return incomplete proposals for evidence and reassess them | [Review](skills/review.md) |
+
+## How a decision reaches you
 
 ```mermaid
 flowchart TD
-    A["8 signed · 4 live"] --> Q{"Where is the queue?"}
-    Q -->|A| D["4 submitted · 4 configured"]
-    Q -->|B| S["8 submitted · 4 configured"]
-    D --> X["4 waiting for documents<br/>Ask what prevents submission"]
-    S --> Y["4 waiting for setup<br/>Check start dates and labor time"]
-    classDef probe fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    class X,Y probe
+    A["Question and records"] --> B["Codex examines causes and options"]
+    B --> C{"Harness checks counts and required fields"}
+    C -->|Missing evidence| D["Ask a specific question"]
+    D -->|New evidence| B
+    C -->|Approval needed| E["Propose one decision"]
+    C -->|Team has authority| F["Delegate"]
+    C -->|Goal met| M["Monitor"]
+    E --> G["Human decision, trial and review"]
+    F --> G
+    G -->|Next review| A
 ```
 
-These fictional examples start with an empty queue and have no dropouts. In practice, signings and activations can involve different customers. Subtracting the totals alone cannot establish backlog or cause.
+If approval gets faster but customers still receive quotes just as late, the problem remains. At the next review, check what happened after approval.
 
-## What the leader sees in case B
+## Getting started
 
-> **Decision this week — Allow a one-week trial of default colors for customers who have agreed to them.**
->
-> Company policy requires the business lead to approve exceptions. The onboarding team runs the trial and reviews it on December 21.
-
-| Decision factor | Fictional evidence and reasoning |
-|---|---|
-| Alternative | All four waiting customers requested immediate access, weakening the scheduled-start explanation. |
-| Estimate | 360 minutes per week ÷ 90 minutes per setup gives 4 activations. Removing 30 minutes could bring that to 6. |
-| Option deferred | Borrowing 180 minutes could also add two activations but would delay another team. |
-| What would change the decision | Revisit the estimate if setup takes over 60 minutes. Stop and restore custom settings on the first contract mismatch or color complaint. |
-
-**Next week, six go live and six are still waiting.** The trial reached its target, but 4 carried over + 8 arrivals − 6 completions leaves 6 in the queue. The business goal is still 8 per week. The next review reopens the diagnosis. A before-and-after change alone cannot prove causation.
-
-## How the decision loop works
-
-Codex reads the records and uses the relevant skills to develop hypotheses and compare options. The Node.js harness checks counts and required evidence fields. A person decides whether to act.
-
-```mermaid
-flowchart TD
-    A["Goal, period and outcome"] --> B{"Business goal met?"}
-    B -->|Yes| M["Monitor"]
-    B -->|No| C{"One plausible constraint?"}
-    C -->|No| Q["Ask for evidence"]
-    C -->|Yes| D["Separate requirements and test alternatives"]
-    D --> E{"Options, authority and stop rules ready?"}
-    E -->|No| Q
-    E -->|Leadership| L["Request approval"]
-    E -->|Team| T["Delegate"]
-    L --> R["Review execution and outcomes"]
-    T --> R
-    R -->|Comparable| A
-    R -->|Breach or missing data| Z["Recommend stopping or defer evaluation"]
-    classDef decision fill:#d1fae5,stroke:#059669,color:#064e3b
-    classDef waitNode fill:#fef3c7,stroke:#d97706,color:#78350f
-    class L,T decision
-    class Q,Z waitNode
-```
-
-When the run asks a question, add evidence and rerun. The tool does not contact staff, change operations or schedule reviews automatically.
-
-### Six skills
-
-| Skill | Question |
-|---|---|
-| [Bottleneck](skills/bottleneck.md) | Would clearing one more item increase final completions? |
-| [First principles](skills/first-principles.md) | What does the customer need, and what is just convention? |
-| [Challenge](skills/challenge.md) | Which record distinguishes competing explanations? What would disprove the hypothesis? |
-| [Algorithm](skills/algorithm.md) | Question requirements → delete → simplify → accelerate → automate. Have earlier steps been considered before the chosen one? |
-| [Time allocation](skills/time-allocation.md) | Can the team decide? Whose approval is needed? |
-| [Review](skills/review.md) | Was the trial run? Did quality suffer? How did completions and queues change? |
-
-## Install and run
-
-Use Git and preferably Node.js 22 or later. The CLI needs no npm packages or API keys. If already installed, run the tests from the existing folder.
+Use Git and preferably Node.js 22 or newer. Run once to install.
 
 ```sh
 git clone https://github.com/appleparklab/Elon-OS.git ~/.codex/skills/elon-os
@@ -86,13 +103,18 @@ cd ~/.codex/skills/elon-os
 node --test
 ```
 
-In a new Codex session, try the following. The skill instructions, example data and CLI output are in Japanese.
+Start a new Codex chat. The procedures and command-line output are in Japanese.
 
 ```text
-$elon-os Eight companies sign each week, but only four go live. Should I hire more salespeople? Please explain in English.
+$elon-os Customers wait too long for quotes. What should I check before hiring? Please answer in English.
 ```
 
-### Reproduce the example with the CLI alone
+You can start with a description. Without figures, expect a question first. Automated checks cover sequential workflows with consistent counts and periods. People verify the evidence and authority. The tool cannot approve changes or contact staff.
+
+<details>
+<summary>For developers · Run the harness on sample data</summary>
+
+These fictional test files cover customer onboarding, a separate workflow from the quote example.
 
 ```sh
 node harness/run.mjs decide examples/missing.json
@@ -100,13 +122,6 @@ node harness/run.mjs decide examples/documents.json
 node harness/run.mjs decide examples/setup.json
 node harness/run.mjs review examples/setup.json examples/next.json
 ```
-
-| Input | Expected output |
-|---|---|
-| [missing.json](examples/missing.json) | 確認 · Ask for stage records. |
-| [documents.json](examples/documents.json) | 確認 · Documents are pending. The cause remains unknown. |
-| [setup.json](examples/setup.json) | 経営判断 · Seek approval for the default-color trial. |
-| [setup.json](examples/setup.json) → [next.json](examples/next.json) | 検証目標達成 · Trial target reached, delta +2. The next status is 確認. |
 
 ## Use your own records
 
@@ -118,8 +133,12 @@ node harness/run.mjs review examples/setup.json examples/next.json
 
 **Privacy**　The CLI sends no data over the network. Optional `--save` stores plaintext inputs and results under `private/history` in the current directory. Git exclusions apply inside this repository. Redact records before sharing. Data sent to Codex is subject to your environment’s data policies.
 
+</details>
+
 ## Sources and implementation
 
 The time-allocation approach draws on the [Dwarkesh Podcast](https://www.dwarkesh.com/p/elon-musk) and the improvement sequence on the [Lex Fridman Podcast at 44:08](https://lexfridman.com/elon-musk-and-neuralink-team-transcript). The weekly limit, consistency checks and approval rules are project design choices.
 
 [Source notes in Japanese](knowledge/sources.md) · [Codex](SKILL.md) · [CLI](harness/run.mjs) · [Decision rules](harness/decision.mjs) · [Tests](tests/decision.test.mjs)
+
+Independent project. No affiliation with Elon Musk or his companies.
