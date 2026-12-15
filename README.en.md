@@ -2,51 +2,53 @@
 
 [ApplePark Lab](https://github.com/appleparklab) · [日本語](README.md) · English · [MIT](LICENSE)
 
-**Which decision needs your attention this week?**
+**What needs your decision this week, and what can your team handle?**
 
-A team asks for another hire because customers are waiting for quotes. If finished quotes sit in the CEO’s inbox, another employee could simply add to the queue.
+Elon OS is a Codex skill for leaders weighing a new hire, automation or a change in approval authority. It traces where work stalls, compares options and identifies **one decision that needs your sign-off**.
 
-Elon OS is a Codex skill for leaders deciding where to spend time, money and authority. It examines operating records, tests competing explanations and compares options. It identifies one decision for leadership, delegates within existing authority, or asks for evidence that could change the recommendation.
+If the team already has authority, it names the owner and the limits. If the records leave room for competing explanations, it asks one question that could change the decision.
 
-## Why Elon OS?
+<picture>
+  <source media="(max-width: 680px)" srcset="docs/system-en-mobile.png">
+  <img src="docs/system-en.png" alt="Set the goal, locate the delay, compare options and check authority. Decide, delegate or ask for evidence. Reassess after the trial.">
+</picture>
 
-In a [Dwarkesh Podcast interview](https://www.dwarkesh.com/p/elon-musk), Elon Musk described spending two to three hours twice a week reviewing an AI chip while holding no regular meetings with a business making steady progress. The guiding question is **where would my involvement change the outcome for the whole business?**
+[Install for Codex](#install) · [Eight procedures](#steps) · [Sources](#principles) · [CLI walkthrough](harness/README.md)
 
-“Elon” acknowledges the inspiration. “OS” describes a repeatable routine for making and revisiting decisions.
+## Before hiring, find out where customers are waiting
 
-| Publicly described principle | Application | Decision it informs |
-|---|---|---|
-| [Focus on the limiting factor](https://www.dwarkesh.com/p/elon-musk) | Check where work accumulates and whether downstream teams have capacity | Where to invest time |
-| [First principles and negative feedback](https://www.ted.com/blog/transforming-transportation-elon-musk-at-ted2013/) | Separate requirements from habits and seek records that contradict the leading explanation | Which rules to challenge |
-| [Question, delete, simplify, accelerate, automate](https://lexfridman.com/elon-musk-and-neuralink-team-transcript) | Examine whether work can be removed before speeding it up | Whether automation is worth funding |
+When quotes go out late, compare the time spent drafting them with the time finished quotes spend awaiting approval. A backlog of drafts makes a case for hiring. A pile of completed quotes in the CEO’s inbox points to a different question. Which quotes actually require the CEO’s approval?
 
-ApplePark Lab designed the weekly focus, comparison rules and conditions for withholding a recommendation. See the [source notes](knowledge/sources.md). This independent project has no affiliation with Musk or his companies.
+The same test applies to automation and executive time. **Would the proposed change shorten the customer’s wait?** Look for the records that would change the answer.
 
-## When to use it
+<picture>
+  <source media="(max-width: 680px)" srcset="docs/decisions-en-mobile.png">
+  <img src="docs/decisions-en.png" alt="Five decisions and their key checks: hiring and downstream capacity, automation and necessary controls, delegation and authority, executive time and impact, and trial outcomes and quality.">
+</picture>
 
-- **Hiring.** Separate time spent working from time spent waiting for approval.
-- **Automation.** Identify what would actually break if a step disappeared.
-- **Operational reviews.** Check whether faster processing in one team improved delivery to customers.
+<details>
+<summary>Walk through the bundled quote approval example</summary>
 
-## A decision in practice
+In the [fictional operating records](examples/quote.json), drafts are ready on time. Even standard quotes wait for the CEO. Two ways to shorten that wait are compared with the current process.
 
-In the [fictional quote example](examples/quote.json), the team completed drafts on time. Standard quotes still waited for CEO approval. Policy allows the CEO to delegate standard pricing while retaining discount review.
+| Option | Projected quotes sent per week | Extra CEO time |
+| --- | ---: | ---: |
+| Keep the current process | 3 | 0 min |
+| Let the department head approve standard prices | 4 | 10 min |
+| Add CEO review time | 4 | 40 min |
 
-![Both options project four quotes per week. Delegation requires ten minutes of CEO time versus forty for extra review.](docs/brief-en.png)
+**The CEO decides whether to try department approval for standard prices for one week.** Discounts still need CEO review. Restore the old process if anyone sends an unauthorized quote.
 
-**Decision requested** — Authorize a one-week trial of department approval for standard quotes.
+Both changes have the same cost and projected volume. Delegating saves 30 minutes of CEO time. If extra CEO review could deliver five quotes within budget, it would win under the volume-first rule.
 
-Both options could raise weekly deliveries from three to four at the same cost. Delegation requires 30 fewer minutes of CEO time. If additional CEO review could deliver five quotes within budget, it would win instead. Restore the previous policy on any unauthorized quote.
+[The following week](examples/quote-next.json), four quotes went out. That met the trial target, but the business needed five. Look at the remaining queue and measure actual customer wait times before claiming the problem is solved.
 
-In the [following week](examples/quote-next.json), four quotes went out. The trial hit its target, but the queue grew and the business still needed five deliveries a week. Investigate the remaining queue and check actual customer wait times before claiming success.
+</details>
 
-## How the system works
+<a id="steps"></a>
+## Eight steps behind the decision
 
-![Codex frames the question, the local harness checks evidence and compares options, and a person decides. New evidence and trial results trigger separate reviews.](docs/system-en.png)
-
-**Before a decision**, Codex develops explanations and alternatives from the records. The [harness](harness/engine.mjs) runs local procedures, rejects contradicted predictions and returns a question if it cannot proceed. Add new evidence and rerun.
-
-**After a trial**, provide the results. The harness checks stop conditions and comparability, then reopens the diagnosis without assuming the previous cause still holds. It does not authorize operational changes, contact staff or schedule recurring jobs.
+Codex reads the question and proposes explanations and options. For workflows with comparable counts, the [local engine](harness/engine.mjs) checks the evidence and authority, compares proposals with the current process, and stops at the first missing fact.
 
 | Procedure | Question |
 |---|---|
@@ -59,8 +61,24 @@ In the [following week](examples/quote-next.json), four quotes went out. The tri
 | [Decision rights](skills/time-allocation/SKILL.md) | Who has the authority to act? |
 | [Review](skills/review/SKILL.md) | Did the outcome improve, and at what cost? |
 
+**People authorize trials.** Elon OS does not approve changes or contact staff. Supply the results to check stop conditions and side effects. If the periods are comparable, the engine looks for the current constraint without carrying over the previous explanation.
+
 [Decision flow](docs/loop-en.png) · [CLI and walkthrough](harness/README.md) · [Input fields in Japanese](references/input.md)
 
+<a id="principles"></a>
+## Why Elon OS?
+
+Would spending time here change the outcome for the whole business? The question draws on [Elon Musk’s account of how he allocates his time](https://www.dwarkesh.com/p/elon-musk). The skill translates that idea and other public remarks into checks a team can run against its own records.
+
+| Publicly described principle | Application | Decision it informs |
+|---|---|---|
+| [Focus on the limiting factor](https://www.dwarkesh.com/p/elon-musk) | Check where work accumulates and whether downstream teams have capacity | Where to invest time |
+| [First principles and negative feedback](https://www.ted.com/blog/transforming-transportation-elon-musk-at-ted2013/) | Separate requirements from habits and seek records that contradict the leading explanation | Which rules to challenge |
+| [Question, delete, simplify, accelerate, automate](https://lexfridman.com/elon-musk-and-neuralink-team-transcript) | Examine whether work can be removed before speeding it up | Whether automation is worth funding |
+
+ApplePark Lab designed the weekly focus, comparison rules and conditions for withholding a recommendation. See the [source notes](knowledge/sources.md). This independent project has no affiliation with Musk or his companies.
+
+<a id="install"></a>
 ## Install and run
 
 Use Git and Node.js 22 or later. No additional skills or npm packages are required. The structured demo runs without Codex.

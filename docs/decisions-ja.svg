@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="743" viewBox="0 0 1440 743" role="img" aria-labelledby="t d">
+<title id="t">経営課題ごとの判断手順</title>
+<desc id="d">増員 → 人手が足りない → 作業時間と待ちを分ける → 次の工程に余力はあるか → 増員か工程変更か / 自動化 → 手作業を減らしたい → 手続きの目的を調べる → 省くと誰が困るか → 廃止・簡素化・自動化 / 権限委譲 → 承認待ちが長い → 規程と例外を確認 → 誰に決裁権があるか → 任せる範囲と例外 / 時間配分 → 会議が多すぎる → 止まっている案件を探す → 経営者の関与で進むか → 自分が関わる案件 / 試行の評価 → 改善の効果を知りたい → 前後の実績を比較 → 品質を保てたか → 継続・見直し・中止</desc>
+<defs><pattern id="dots" x="0" y="0" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="1.05" fill="#d4dcf0"/></pattern></defs>
+<rect width="1440" height="743" fill="white"/>
+<g font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',Meiryo,sans-serif"><text x="48" y="77" font-size="38" fill="#101822" font-weight="750" text-anchor="start" >経営課題ごとの判断手順</text>
+<text x="1392" y="71" font-size="21" fill="#415066" font-weight="600" text-anchor="end" font-family="Consolas,Menlo,monospace" letter-spacing="0.5">ELON OS  /  02    USE CASES</text>
+<path d="M50 111H1390" stroke="#101822" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<rect x="786" y="113" width="335" height="577" fill="#f1f5ff"/>
+<text x="50" y="176" font-size="24" fill="#415066" font-weight="650" text-anchor="start" >議題</text>
+<text x="224" y="176" font-size="24" fill="#415066" font-weight="650" text-anchor="start" >相談のきっかけ</text>
+<text x="499" y="176" font-size="24" fill="#415066" font-weight="650" text-anchor="start" >最初にすること</text>
+<text x="807" y="176" font-size="24" fill="#214ee5" font-weight="650" text-anchor="start" >判断を分ける問い</text>
+<text x="1142" y="176" font-size="24" fill="#415066" font-weight="650" text-anchor="start" >決めること</text>
+<path d="M50 204H1390" stroke="#ccd4df" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="50" y="262" font-size="27" fill="#101822" font-weight="720" text-anchor="start" >増員</text>
+<text x="224" y="262" font-size="23" fill="#101822" font-weight="500" text-anchor="start" >人手が足りない</text>
+<text x="499" y="262" font-size="23" fill="#101822" font-weight="500" text-anchor="start" >作業時間と待ちを分ける</text>
+<text x="807" y="262" font-size="23" fill="#214ee5" font-weight="650" text-anchor="start" >次の工程に余力はあるか</text>
+<text x="1142" y="262" font-size="23" fill="#101822" font-weight="500" text-anchor="start" >増員か工程変更か</text>
+<path d="M50 301H1390" stroke="#ccd4df" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="50" y="359" font-size="27" fill="#101822" font-weight="720" text-anchor="start" >自動化</text>
+<text x="224" y="359" font-size="23" fill="#101822" font-weight="500" text-anchor="start" >手作業を減らしたい</text>
+<text x="499" y="359" font-size="23" fill="#101822" font-weight="500" text-anchor="start" >手続きの目的を調べる</text>
+<text x="807" y="359" font-size="23" fill="#214ee5" font-weight="650" text-anchor="start" >省くと誰が困るか</text>
+<text x="1142" y="359" font-size="23" fill="#101822" font-weight="500" text-anchor="start" >廃止・簡素化・自動化</text>
+<path d="M50 398H1390" stroke="#ccd4df" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="50" y="456" font-size="27" fill="#101822" font-weight="720" text-anchor="start" >権限委譲</text>
+<text x="224" y="456" font-size="23" fill="#101822" font-weight="500" text-anchor="start" >承認待ちが長い</text>
+<text x="499" y="456" font-size="23" fill="#101822" font-weight="500" text-anchor="start" >規程と例外を確認</text>
+<text x="807" y="456" font-size="23" fill="#214ee5" font-weight="650" text-anchor="start" >誰に決裁権があるか</text>
+<text x="1142" y="456" font-size="23" fill="#101822" font-weight="500" text-anchor="start" >任せる範囲と例外</text>
+<path d="M50 495H1390" stroke="#ccd4df" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="50" y="553" font-size="27" fill="#101822" font-weight="720" text-anchor="start" >時間配分</text>
+<text x="224" y="553" font-size="23" fill="#101822" font-weight="500" text-anchor="start" >会議が多すぎる</text>
+<text x="499" y="553" font-size="23" fill="#101822" font-weight="500" text-anchor="start" >止まっている案件を探す</text>
+<text x="807" y="553" font-size="23" fill="#214ee5" font-weight="650" text-anchor="start" >経営者の関与で進むか</text>
+<text x="1142" y="553" font-size="23" fill="#101822" font-weight="500" text-anchor="start" >自分が関わる案件</text>
+<path d="M50 592H1390" stroke="#ccd4df" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="50" y="650" font-size="27" fill="#101822" font-weight="720" text-anchor="start" >試行の評価</text>
+<text x="224" y="650" font-size="23" fill="#101822" font-weight="500" text-anchor="start" >改善の効果を知りたい</text>
+<text x="499" y="650" font-size="23" fill="#101822" font-weight="500" text-anchor="start" >前後の実績を比較</text>
+<text x="807" y="650" font-size="23" fill="#214ee5" font-weight="650" text-anchor="start" >品質を保てたか</text>
+<text x="1142" y="650" font-size="23" fill="#101822" font-weight="500" text-anchor="start" >継続・見直し・中止</text>
+<path d="M50 689H1390" stroke="#101822" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+</g></svg>

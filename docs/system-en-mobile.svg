@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1184" viewBox="0 0 720 1184" role="img" aria-labelledby="t d">
+<title id="t">From a question to a decision</title>
+<desc id="d">From a question to a decision</desc>
+<defs><pattern id="dots" x="0" y="0" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="1.05" fill="#d4dcf0"/></pattern></defs>
+<rect width="720" height="1184" fill="white"/>
+<g font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',Meiryo,sans-serif"><text x="26" y="67" font-size="32" fill="#101822" font-weight="720" text-anchor="start" >From a question to a decision</text>
+<text x="694" y="64" font-size="21" fill="#415066" font-weight="600" text-anchor="end" font-family="Consolas,Menlo,monospace" letter-spacing="0.5">01 / ELON OS</text>
+<path d="M26 98H694" stroke="#101822" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M68 206v44" stroke="#101822" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M-9 -9 L0 0 L-9 9" stroke="#101822" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(68 250) rotate(90)"/>
+<circle cx="68" cy="172" r="32" fill="#ffffff" stroke="#101822" stroke-width="3"/>
+<text x="68" y="182" font-size="27" fill="#101822" font-weight="600" text-anchor="middle" font-family="Consolas,Menlo,monospace" letter-spacing="0.5">01</text>
+<text x="131" y="168" font-size="34" fill="#101822" font-weight="710" text-anchor="start" >Set the goal</text>
+<text x="131" y="209" font-size="28" fill="#415066" font-weight="500" text-anchor="start" >What is the goal?</text>
+<path d="M68 328v44" stroke="#101822" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M-9 -9 L0 0 L-9 9" stroke="#101822" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(68 372) rotate(90)"/>
+<circle cx="68" cy="294" r="32" fill="#ffffff" stroke="#101822" stroke-width="3"/>
+<text x="68" y="304" font-size="27" fill="#101822" font-weight="600" text-anchor="middle" font-family="Consolas,Menlo,monospace" letter-spacing="0.5">02</text>
+<text x="131" y="290" font-size="34" fill="#101822" font-weight="710" text-anchor="start" >Find the delay</text>
+<text x="131" y="331" font-size="28" fill="#415066" font-weight="500" text-anchor="start" >What holds it up?</text>
+<path d="M68 450v44" stroke="#101822" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M-9 -9 L0 0 L-9 9" stroke="#101822" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(68 494) rotate(90)"/>
+<circle cx="68" cy="416" r="32" fill="#ffffff" stroke="#101822" stroke-width="3"/>
+<text x="68" y="426" font-size="27" fill="#101822" font-weight="600" text-anchor="middle" font-family="Consolas,Menlo,monospace" letter-spacing="0.5">03</text>
+<text x="131" y="412" font-size="34" fill="#101822" font-weight="710" text-anchor="start" >Compare plans</text>
+<text x="131" y="453" font-size="28" fill="#415066" font-weight="500" text-anchor="start" >Gains and costs?</text>
+<circle cx="68" cy="538" r="32" fill="#214ee5" stroke="#214ee5" stroke-width="3"/>
+<text x="68" y="548" font-size="27" fill="#ffffff" font-weight="600" text-anchor="middle" font-family="Consolas,Menlo,monospace" letter-spacing="0.5">04</text>
+<text x="131" y="534" font-size="34" fill="#214ee5" font-weight="710" text-anchor="start" >Check rights</text>
+<text x="131" y="575" font-size="28" fill="#415066" font-weight="500" text-anchor="start" >Who can approve?</text>
+<rect x="25" y="610" width="670" height="545" fill="#f8faff"/>
+<rect x="25" y="610" width="670" height="545" fill="url(#dots)"/>
+<path d="M68 571V802Q68 826 92 826H115M68 665Q68 689 92 689H115" stroke="#214ee5" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M68 799V939Q68 963 92 963H115" stroke="#415066" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="6 7"/>
+<path d="M-11 -11 L0 0 L-11 11" stroke="#214ee5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(115 689) rotate(0)"/>
+<text x="148" y="688" font-size="32" fill="#214ee5" font-weight="690" text-anchor="start" >Ask the executive</text>
+<text x="148" y="730" font-size="27" fill="#415066" font-weight="500" text-anchor="start" >Name one decision to make.</text>
+<path d="M-11 -11 L0 0 L-11 11" stroke="#214ee5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(115 826) rotate(0)"/>
+<text x="148" y="825" font-size="32" fill="#214ee5" font-weight="690" text-anchor="start" >Delegate to a team</text>
+<text x="148" y="867" font-size="27" fill="#415066" font-weight="500" text-anchor="start" >Specify the owner and limits.</text>
+<path d="M-11 -11 L0 0 L-11 11" stroke="#415066" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(115 963) rotate(0)"/>
+<text x="148" y="962" font-size="32" fill="#101822" font-weight="690" text-anchor="start" >Pause for evidence</text>
+<text x="148" y="1004" font-size="27" fill="#415066" font-weight="500" text-anchor="start" >Ask one question that matters.</text>
+<path d="M585 689H645V203Q645 172 614 172H524 M585 826H645V689" stroke="#214ee5" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M-11 -11 L0 0 L-11 11" stroke="#214ee5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(524 172) rotate(180)"/>
+<text x="50" y="1105" font-size="27" fill="#214ee5" font-weight="650" text-anchor="start" >After a trial, review results and reassess.</text>
+</g></svg>

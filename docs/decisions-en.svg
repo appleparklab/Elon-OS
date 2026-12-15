@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="743" viewBox="0 0 1440 743" role="img" aria-labelledby="t d">
+<title id="t">Five management decisions</title>
+<desc id="d">Hiring → Work is piling up → Separate work from waits → Can the next step keep up? → Hire or change the flow / Automation → Too much manual work → Find the rule’s purpose → What breaks if we drop it? → Cut, simplify or automate / Delegation → Approvals take too long → Read the policy → Who can approve what? → Set limits and exceptions / Time → Too many meetings → Find stalled decisions → Would leadership help? → Choose where to step in / Review → Did the trial help? → Compare the periods → Did quality hold up? → Continue, revise or stop</desc>
+<defs><pattern id="dots" x="0" y="0" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="1.05" fill="#d4dcf0"/></pattern></defs>
+<rect width="1440" height="743" fill="white"/>
+<g font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',Meiryo,sans-serif"><text x="48" y="77" font-size="38" fill="#101822" font-weight="750" text-anchor="start" >Five management decisions</text>
+<text x="1392" y="71" font-size="21" fill="#415066" font-weight="600" text-anchor="end" font-family="Consolas,Menlo,monospace" letter-spacing="0.5">ELON OS  /  02    USE CASES</text>
+<path d="M50 111H1390" stroke="#101822" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<rect x="786" y="113" width="335" height="577" fill="#f1f5ff"/>
+<text x="50" y="176" font-size="24" fill="#415066" font-weight="650" text-anchor="start" >Issue</text>
+<text x="224" y="176" font-size="24" fill="#415066" font-weight="650" text-anchor="start" >Starting point</text>
+<text x="499" y="176" font-size="24" fill="#415066" font-weight="650" text-anchor="start" >First check</text>
+<text x="807" y="176" font-size="24" fill="#214ee5" font-weight="650" text-anchor="start" >Deciding question</text>
+<text x="1142" y="176" font-size="24" fill="#415066" font-weight="650" text-anchor="start" >Decision</text>
+<path d="M50 204H1390" stroke="#ccd4df" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="50" y="262" font-size="23" fill="#101822" font-weight="720" text-anchor="start" >Hiring</text>
+<text x="224" y="262" font-size="19" fill="#101822" font-weight="500" text-anchor="start" >Work is piling up</text>
+<text x="499" y="262" font-size="19" fill="#101822" font-weight="500" text-anchor="start" >Separate work from waits</text>
+<text x="807" y="262" font-size="19" fill="#214ee5" font-weight="650" text-anchor="start" >Can the next step keep up?</text>
+<text x="1142" y="262" font-size="19" fill="#101822" font-weight="500" text-anchor="start" >Hire or change the flow</text>
+<path d="M50 301H1390" stroke="#ccd4df" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="50" y="359" font-size="23" fill="#101822" font-weight="720" text-anchor="start" >Automation</text>
+<text x="224" y="359" font-size="19" fill="#101822" font-weight="500" text-anchor="start" >Too much manual work</text>
+<text x="499" y="359" font-size="19" fill="#101822" font-weight="500" text-anchor="start" >Find the rule’s purpose</text>
+<text x="807" y="359" font-size="19" fill="#214ee5" font-weight="650" text-anchor="start" >What breaks if we drop it?</text>
+<text x="1142" y="359" font-size="19" fill="#101822" font-weight="500" text-anchor="start" >Cut, simplify or automate</text>
+<path d="M50 398H1390" stroke="#ccd4df" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="50" y="456" font-size="23" fill="#101822" font-weight="720" text-anchor="start" >Delegation</text>
+<text x="224" y="456" font-size="19" fill="#101822" font-weight="500" text-anchor="start" >Approvals take too long</text>
+<text x="499" y="456" font-size="19" fill="#101822" font-weight="500" text-anchor="start" >Read the policy</text>
+<text x="807" y="456" font-size="19" fill="#214ee5" font-weight="650" text-anchor="start" >Who can approve what?</text>
+<text x="1142" y="456" font-size="19" fill="#101822" font-weight="500" text-anchor="start" >Set limits and exceptions</text>
+<path d="M50 495H1390" stroke="#ccd4df" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="50" y="553" font-size="23" fill="#101822" font-weight="720" text-anchor="start" >Time</text>
+<text x="224" y="553" font-size="19" fill="#101822" font-weight="500" text-anchor="start" >Too many meetings</text>
+<text x="499" y="553" font-size="19" fill="#101822" font-weight="500" text-anchor="start" >Find stalled decisions</text>
+<text x="807" y="553" font-size="19" fill="#214ee5" font-weight="650" text-anchor="start" >Would leadership help?</text>
+<text x="1142" y="553" font-size="19" fill="#101822" font-weight="500" text-anchor="start" >Choose where to step in</text>
+<path d="M50 592H1390" stroke="#ccd4df" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="50" y="650" font-size="23" fill="#101822" font-weight="720" text-anchor="start" >Review</text>
+<text x="224" y="650" font-size="19" fill="#101822" font-weight="500" text-anchor="start" >Did the trial help?</text>
+<text x="499" y="650" font-size="19" fill="#101822" font-weight="500" text-anchor="start" >Compare the periods</text>
+<text x="807" y="650" font-size="19" fill="#214ee5" font-weight="650" text-anchor="start" >Did quality hold up?</text>
+<text x="1142" y="650" font-size="19" fill="#101822" font-weight="500" text-anchor="start" >Continue, revise or stop</text>
+<path d="M50 689H1390" stroke="#101822" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+</g></svg>

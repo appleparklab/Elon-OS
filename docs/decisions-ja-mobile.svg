@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1538" viewBox="0 0 720 1538" role="img" aria-labelledby="t d">
+<title id="t">経営課題ごとの判断手順</title>
+<desc id="d">経営課題ごとの判断手順</desc>
+<defs><pattern id="dots" x="0" y="0" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="1.05" fill="#d4dcf0"/></pattern></defs>
+<rect width="720" height="1538" fill="white"/>
+<g font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',Meiryo,sans-serif"><text x="26" y="67" font-size="38" fill="#101822" font-weight="720" text-anchor="start" >経営課題ごとの判断手順</text>
+<text x="694" y="64" font-size="21" fill="#415066" font-weight="600" text-anchor="end" font-family="Consolas,Menlo,monospace" letter-spacing="0.5">02 / ELON OS</text>
+<path d="M26 98H694" stroke="#101822" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="26" y="154" font-size="34" fill="#101822" font-weight="720" text-anchor="start" >増員</text>
+<text x="692" y="152" font-size="26" fill="#415066" font-weight="500" text-anchor="end" >人手が足りない</text>
+<text x="26" y="216" font-size="24" fill="#415066" font-weight="600" text-anchor="start" font-family="Consolas,Menlo,monospace" letter-spacing="0.5">最初に確認</text>
+<text x="238" y="216" font-size="29" fill="#101822" font-weight="500" text-anchor="start" >作業時間と待ちを分ける</text>
+<text x="26" y="276" font-size="24" fill="#214ee5" font-weight="600" text-anchor="start" font-family="Consolas,Menlo,monospace" letter-spacing="0.5">判断の軸</text>
+<text x="238" y="276" font-size="29" fill="#214ee5" font-weight="660" text-anchor="start" >次の工程に余力はあるか</text>
+<text x="26" y="336" font-size="24" fill="#415066" font-weight="600" text-anchor="start" font-family="Consolas,Menlo,monospace" letter-spacing="0.5">決めること</text>
+<text x="238" y="336" font-size="29" fill="#101822" font-weight="500" text-anchor="start" >増員か工程変更か</text>
+<path d="M26 380H694" stroke="#ccd4df" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="26" y="434" font-size="34" fill="#101822" font-weight="720" text-anchor="start" >自動化</text>
+<text x="692" y="432" font-size="26" fill="#415066" font-weight="500" text-anchor="end" >手作業を減らしたい</text>
+<text x="26" y="496" font-size="24" fill="#415066" font-weight="600" text-anchor="start" font-family="Consolas,Menlo,monospace" letter-spacing="0.5">最初に確認</text>
+<text x="238" y="496" font-size="29" fill="#101822" font-weight="500" text-anchor="start" >手続きの目的を調べる</text>
+<text x="26" y="556" font-size="24" fill="#214ee5" font-weight="600" text-anchor="start" font-family="Consolas,Menlo,monospace" letter-spacing="0.5">判断の軸</text>
+<text x="238" y="556" font-size="29" fill="#214ee5" font-weight="660" text-anchor="start" >省くと誰が困るか</text>
+<text x="26" y="616" font-size="24" fill="#415066" font-weight="600" text-anchor="start" font-family="Consolas,Menlo,monospace" letter-spacing="0.5">決めること</text>
+<text x="238" y="616" font-size="29" fill="#101822" font-weight="500" text-anchor="start" >廃止・簡素化・自動化</text>
+<path d="M26 660H694" stroke="#ccd4df" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="26" y="714" font-size="34" fill="#101822" font-weight="720" text-anchor="start" >権限委譲</text>
+<text x="692" y="712" font-size="26" fill="#415066" font-weight="500" text-anchor="end" >承認待ちが長い</text>
+<text x="26" y="776" font-size="24" fill="#415066" font-weight="600" text-anchor="start" font-family="Consolas,Menlo,monospace" letter-spacing="0.5">最初に確認</text>
+<text x="238" y="776" font-size="29" fill="#101822" font-weight="500" text-anchor="start" >規程と例外を確認</text>
+<text x="26" y="836" font-size="24" fill="#214ee5" font-weight="600" text-anchor="start" font-family="Consolas,Menlo,monospace" letter-spacing="0.5">判断の軸</text>
+<text x="238" y="836" font-size="29" fill="#214ee5" font-weight="660" text-anchor="start" >誰に決裁権があるか</text>
+<text x="26" y="896" font-size="24" fill="#415066" font-weight="600" text-anchor="start" font-family="Consolas,Menlo,monospace" letter-spacing="0.5">決めること</text>
+<text x="238" y="896" font-size="29" fill="#101822" font-weight="500" text-anchor="start" >任せる範囲と例外</text>
+<path d="M26 940H694" stroke="#ccd4df" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="26" y="994" font-size="34" fill="#101822" font-weight="720" text-anchor="start" >時間配分</text>
+<text x="692" y="992" font-size="26" fill="#415066" font-weight="500" text-anchor="end" >会議が多すぎる</text>
+<text x="26" y="1056" font-size="24" fill="#415066" font-weight="600" text-anchor="start" font-family="Consolas,Menlo,monospace" letter-spacing="0.5">最初に確認</text>
+<text x="238" y="1056" font-size="29" fill="#101822" font-weight="500" text-anchor="start" >止まっている案件を探す</text>
+<text x="26" y="1116" font-size="24" fill="#214ee5" font-weight="600" text-anchor="start" font-family="Consolas,Menlo,monospace" letter-spacing="0.5">判断の軸</text>
+<text x="238" y="1116" font-size="29" fill="#214ee5" font-weight="660" text-anchor="start" >経営者の関与で進むか</text>
+<text x="26" y="1176" font-size="24" fill="#415066" font-weight="600" text-anchor="start" font-family="Consolas,Menlo,monospace" letter-spacing="0.5">決めること</text>
+<text x="238" y="1176" font-size="29" fill="#101822" font-weight="500" text-anchor="start" >自分が関わる案件</text>
+<path d="M26 1220H694" stroke="#ccd4df" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="26" y="1274" font-size="34" fill="#101822" font-weight="720" text-anchor="start" >試行の評価</text>
+<text x="692" y="1272" font-size="26" fill="#415066" font-weight="500" text-anchor="end" >改善の効果を知りたい</text>
+<text x="26" y="1336" font-size="24" fill="#415066" font-weight="600" text-anchor="start" font-family="Consolas,Menlo,monospace" letter-spacing="0.5">最初に確認</text>
+<text x="238" y="1336" font-size="29" fill="#101822" font-weight="500" text-anchor="start" >前後の実績を比較</text>
+<text x="26" y="1396" font-size="24" fill="#214ee5" font-weight="600" text-anchor="start" font-family="Consolas,Menlo,monospace" letter-spacing="0.5">判断の軸</text>
+<text x="238" y="1396" font-size="29" fill="#214ee5" font-weight="660" text-anchor="start" >品質を保てたか</text>
+<text x="26" y="1456" font-size="24" fill="#415066" font-weight="600" text-anchor="start" font-family="Consolas,Menlo,monospace" letter-spacing="0.5">決めること</text>
+<text x="238" y="1456" font-size="29" fill="#101822" font-weight="500" text-anchor="start" >継続・見直し・中止</text>
+<path d="M26 1500H694" stroke="#ccd4df" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+</g></svg>

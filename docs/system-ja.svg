@@ -1,3 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="658" viewBox="0 0 1200 658" font-family="Arial,Yu Gothic UI,Meiryo,sans-serif">
-<rect width="1200" height="658" rx="16" fill="#f0f4f7"/>
-<defs><marker id="tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#087e71"/></marker></defs><text x="45" y="54" fill="#087e71" font-size="20" font-weight="700">ELON OS    /    SYSTEM MAP</text><text x="44" y="113" fill="#10283f" font-size="42" font-weight="700">判断を支える二つのループ</text><rect x="44" y="176" width="298" height="300" rx="12" fill="white"/><rect x="394" y="176" width="411" height="300" rx="12" fill="#122c43"/><rect x="857" y="176" width="300" height="300" rx="12" fill="white"/><text x="64" y="217" fill="#09796c" font-size="19" font-weight="700">01   /   CODEX</text><text x="418" y="217" fill="#69dcca" font-size="19" font-weight="700">02   /   HARNESS</text><text x="878" y="217" fill="#09796c" font-size="19" font-weight="700">03   /   OWNER</text><text x="64" y="272" fill="#152d42" font-size="27" font-weight="700">問いと仮説を作る</text><text x="64" y="318" fill="#152d42" font-size="22" font-weight="500">相談から目的を整理</text><text x="64" y="355" fill="#152d42" font-size="22" font-weight="500">記録と推測を分ける</text><text x="64" y="392" fill="#152d42" font-size="22" font-weight="500">別の原因と案を考える</text><text x="64" y="449" fill="#087e71" font-size="18" font-weight="500">SKILL.md  +  skills/</text><text x="418" y="272" fill="#fff" font-size="27" font-weight="700">条件を検査し、案を比較</text><text x="418" y="318" fill="#fff" font-size="22" font-weight="500">工程の待ちと処理能力を照合</text><text x="418" y="355" fill="#fff" font-size="22" font-weight="500">予測と観察の矛盾を検出</text><text x="418" y="392" fill="#fff" font-size="22" font-weight="500">費用・時間の範囲で順位付け</text><text x="418" y="449" fill="#69dcca" font-size="18" font-weight="500">harness/engine.mjs</text><text x="878" y="272" fill="#152d42" font-size="27" font-weight="700">決めて試す</text><text x="878" y="318" fill="#152d42" font-size="22" font-weight="500">承認または委任</text><text x="878" y="355" fill="#152d42" font-size="22" font-weight="500">副作用を監視</text><text x="878" y="392" fill="#152d42" font-size="22" font-weight="500">次の期間の実績を記録</text><text x="878" y="449" fill="#087e71" font-size="18" font-weight="500">実施者と責任者</text><path d="M343 315H390" fill="none" stroke="#087e71" stroke-width="3.5" marker-end="url(#tip)"/><path d="M805 315H853" fill="none" stroke="#087e71" stroke-width="3.5" marker-end="url(#tip)"/><path d="M490 477V528H198V480" fill="none" stroke="#087e71" stroke-width="3.5" marker-end="url(#tip)"/><path d="M1007 477V600H695V480" fill="none" stroke="#087e71" stroke-width="3.5" marker-end="url(#tip)"/><text x="216" y="562" fill="#087e71" font-size="22" font-weight="700">根拠不足なら再調査</text><text x="701" y="635" fill="#087e71" font-size="22" font-weight="700">実績から再判定</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="692" viewBox="0 0 1440 692" role="img" aria-labelledby="t d">
+<title id="t">相談から経営判断まで</title>
+<desc id="d">目標を定める  顧客は何を待つ？ / 原因を絞る  どこで仕事が滞る？ / 案を比べる  効果と負担は？ / 権限を確認  誰が決められる？ / 経営者が決める  必要な決裁を一つに絞る / 現場に任せる  担当者と権限の範囲を示す / 判断を保留する  次に確かめる一点を示す</desc>
+<defs><pattern id="dots" x="0" y="0" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="1.05" fill="#d4dcf0"/></pattern></defs>
+<rect width="1440" height="692" fill="white"/>
+<g font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',Meiryo,sans-serif"><text x="48" y="77" font-size="38" fill="#101822" font-weight="750" text-anchor="start" >相談から経営判断まで</text>
+<text x="1392" y="71" font-size="21" fill="#415066" font-weight="600" text-anchor="end" font-family="Consolas,Menlo,monospace" letter-spacing="0.5">ELON OS  /  01    WORKFLOW</text>
+<path d="M50 111H1390" stroke="#101822" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<rect x="50" y="322" width="1340" height="326" fill="#f8faff"/>
+<rect x="50" y="322" width="1340" height="326" fill="url(#dots)"/>
+<path d="M186 322h166" stroke="#101822" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M-10 -10 L0 0 L-10 10" stroke="#101822" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(352 322) rotate(0)"/>
+<circle cx="154" cy="322" r="32" fill="#ffffff" stroke="#101822" stroke-width="3"/>
+<text x="154" y="331" font-size="26" fill="#101822" font-weight="600" text-anchor="middle" font-family="Consolas,Menlo,monospace" letter-spacing="0.5">01</text>
+<text x="154" y="207" font-size="32" fill="#101822" font-weight="710" text-anchor="middle" >目標を定める</text>
+<text x="154" y="252" font-size="23" fill="#415066" font-weight="500" text-anchor="middle" >顧客は何を待つ？</text>
+<path d="M430 322h166" stroke="#101822" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M-10 -10 L0 0 L-10 10" stroke="#101822" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(596 322) rotate(0)"/>
+<circle cx="398" cy="322" r="32" fill="#ffffff" stroke="#101822" stroke-width="3"/>
+<text x="398" y="331" font-size="26" fill="#101822" font-weight="600" text-anchor="middle" font-family="Consolas,Menlo,monospace" letter-spacing="0.5">02</text>
+<text x="398" y="207" font-size="32" fill="#101822" font-weight="710" text-anchor="middle" >原因を絞る</text>
+<text x="398" y="252" font-size="23" fill="#415066" font-weight="500" text-anchor="middle" >どこで仕事が滞る？</text>
+<path d="M674 322h166" stroke="#101822" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M-10 -10 L0 0 L-10 10" stroke="#101822" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(840 322) rotate(0)"/>
+<circle cx="642" cy="322" r="32" fill="#ffffff" stroke="#101822" stroke-width="3"/>
+<text x="642" y="331" font-size="26" fill="#101822" font-weight="600" text-anchor="middle" font-family="Consolas,Menlo,monospace" letter-spacing="0.5">03</text>
+<text x="642" y="207" font-size="32" fill="#101822" font-weight="710" text-anchor="middle" >案を比べる</text>
+<text x="642" y="252" font-size="23" fill="#415066" font-weight="500" text-anchor="middle" >効果と負担は？</text>
+<circle cx="886" cy="322" r="44" fill="#e3eaff" stroke="none" stroke-width="0"/>
+<circle cx="886" cy="322" r="32" fill="#214ee5" stroke="#214ee5" stroke-width="3"/>
+<text x="886" y="331" font-size="26" fill="#ffffff" font-weight="600" text-anchor="middle" font-family="Consolas,Menlo,monospace" letter-spacing="0.5">04</text>
+<text x="886" y="207" font-size="32" fill="#214ee5" font-weight="710" text-anchor="middle" >権限を確認</text>
+<text x="886" y="252" font-size="23" fill="#415066" font-weight="500" text-anchor="middle" >誰が決められる？</text>
+<path d="M919 322H1051 M966 322Q993 322 993 295V222Q993 195 1020 195H1051" stroke="#214ee5" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M-10 -10 L0 0 L-10 10" stroke="#214ee5" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(1051 195) rotate(0)"/>
+<path d="M-10 -10 L0 0 L-10 10" stroke="#214ee5" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(1051 322) rotate(0)"/>
+<path d="M965 322Q993 322 993 350V422Q993 449 1020 449H1051" stroke="#415066" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="6 7"/>
+<path d="M-10 -10 L0 0 L-10 10" stroke="#415066" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(1051 449) rotate(0)"/>
+<text x="1076" y="196" font-size="30" fill="#214ee5" font-weight="720" text-anchor="start" >経営者が決める</text>
+<text x="1076" y="237" font-size="22" fill="#415066" font-weight="500" text-anchor="start" >必要な決裁を一つに絞る</text>
+<text x="1076" y="323" font-size="30" fill="#214ee5" font-weight="720" text-anchor="start" >現場に任せる</text>
+<text x="1076" y="364" font-size="22" fill="#415066" font-weight="500" text-anchor="start" >担当者と権限の範囲を示す</text>
+<text x="1076" y="450" font-size="30" fill="#101822" font-weight="720" text-anchor="start" >判断を保留する</text>
+<text x="1076" y="491" font-size="22" fill="#415066" font-weight="500" text-anchor="start" >次に確かめる一点を示す</text>
+<path d="M925 322H964" stroke="#214ee5" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<circle cx="965" cy="322" r="5.5" fill="#214ee5" stroke="none" stroke-width="0"/>
+<path d="M995 449H444Q398 449 398 403V367" stroke="#415066" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="6 7"/>
+<path d="M-9 -9 L0 0 L-9 9" stroke="#415066" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(398 367) rotate(-90)"/>
+<circle cx="995" cy="449" r="5" fill="#415066" stroke="none" stroke-width="0"/>
+<rect x="538" y="428" width="320" height="43" fill="#f8faff"/>
+<text x="698" y="458" font-size="24" fill="#415066" font-weight="630" text-anchor="middle" >不足した記録を補って再検討</text>
+<path d="M1368 195H1373Q1406 195 1406 228V550Q1406 590 1366 590H194Q154 590 154 550V367 M1368 322H1406" stroke="#214ee5" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M-10 -10 L0 0 L-10 10" stroke="#214ee5" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="translate(154 367) rotate(-90)"/>
+<circle cx="1406" cy="322" r="5" fill="#214ee5" stroke="none" stroke-width="0"/>
+<rect x="460" y="569" width="610" height="43" fill="#f8faff"/>
+<text x="765" y="599" font-size="24" fill="#214ee5" font-weight="630" text-anchor="middle" >試行後は実績と副作用を確かめ、原因を見直す</text>
+</g></svg>
